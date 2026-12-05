@@ -16,19 +16,7 @@ Mindful is built on real Microsoft News click logs and is designed to measure ho
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[User click history] --> B[User profile embedding]
-    C[Article text] --> D[Article embeddings]
-    B --> E[FAISS retrieval<br/>top-K candidates]
-    D --> E
-    E --> F[LightGBM ranker]
-    F --> H[RAG LLM reranker]
-    H --> J[Recommendations]
-    J --> K[Prediction logs]
-    K --> L[Drift monitoring]
-    K --> M[Off-policy evaluation]
-```
+![Mindful architecture](docs/architecture.png)
 
 ### 1. Two-stage recommender
 Articles are embedded from their title and abstract. Each user is represented by the articles they've clicked. **FAISS** retrieves the top candidates by embedding similarity, and a **LightGBM** ranker reorders them using features like profile similarity, category match, popularity, and recency. Evaluated with **AUC** and **nDCG** on held-out impressions.

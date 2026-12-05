@@ -1,7 +1,8 @@
 # MIND dataset (3.2 GB, files exceed GitHub's 100 MB limit; MSR license)
+data/
 dataset MIND/
 
-# Cloned Microsoft MIND repo (has its own .git — would become a broken embedded repo)
+# Cloned Microsoft MIND repo 
 MIND/
 
 # Python

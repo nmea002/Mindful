@@ -74,7 +74,7 @@ MIND is used under the [Microsoft Research License Terms](https://msnews.github.
 
 ## Roadmap
 
-- [ ] Data loading and exploration
+- [X] Data loading and exploration
 - [ ] Baseline recommender (FAISS retrieval + LightGBM ranker)
 - [ ] Entity-embedding ablation
 - [ ] Off-policy evaluation with true propensities

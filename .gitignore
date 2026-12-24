@@ -1,9 +1,9 @@
 # MIND dataset (3.2 GB, files exceed GitHub's 100 MB limit; MSR license)
-data/
-dataset MIND/
+datasets/
+MIND dataset/
 
 # Cloned Microsoft MIND repo 
-MIND/
+MIND crawler/
 
 # Python
 __pycache__/
